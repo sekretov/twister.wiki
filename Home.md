@@ -1,4 +1,4 @@
-Welcome to the twister wiki!\n
+Welcome to the twister wiki!<br>
 Twisters developer’s links
 ==========================
 [User Stories](https://github.com/sekretov/twister/wiki/User-Stories)
