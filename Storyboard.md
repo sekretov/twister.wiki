@@ -1,1 +1,2 @@
-[First Sprint](https://docs.google.com/presentation/d/1Pa4OrnLom3FkaeAJTlvt56YGGDBFgayUd5plOcwf3Is/edit#slide=id.p)
+* [First Sprint](https://docs.google.com/presentation/d/1Pa4OrnLom3FkaeAJTlvt56YGGDBFgayUd5plOcwf3Is/edit?usp=sharing)
+* [Second Sprint](https://docs.google.com/presentation/d/1xIS6Bm4lWgBlZ0XHcJdI8INOIdSHAi_5meyp0ptnNAk/edit?usp=sharing)
