@@ -1,9 +1,9 @@
-##Roles
+## Roles
 
 * Administrator
 * User
 
-##Stories
+## Stories
 
 As a user of the simplified Twitter clone I would like to be able to create a new Twit.
 
